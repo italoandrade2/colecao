@@ -5,10 +5,10 @@ Django (backend) + React com Vite (frontend).
 
 ## Integrantes
 
-Italo Andrade Costa - RGM: 11261103546
-Heitor Scatena Chaves - RGM: 11261102621
-Henry Nunes Schoeffer - RGM: 1126111454
-Marcos Vinícius dos Santos Pereira - RGM: 11261103161
+- Italo Andrade Costa - RGM: 11261103546
+- Heitor Scatena Chaves - RGM: 11261102621
+- Henry Nunes Schoeffer - RGM: 1126111454
+- Marcos Vinícius dos Santos Pereira - RGM: 11261103161
 
 ## Variante
 
