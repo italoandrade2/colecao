@@ -12,7 +12,7 @@ node_modules/
 frontend/node_modules/
 frontend/dist/
 
-# Ambiente e segredos
+# Credenciais e configurações locais
 .env
 
 # Editor
